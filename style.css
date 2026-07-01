@@ -1,0 +1,337 @@
+/*
+    Color Path
+    style.css
+*/
+
+/* ---------- Reset ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- Page ---------- */
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #1d1d1d;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    min-height: 100vh;
+
+    padding: 30px;
+
+}
+
+/* ---------- Header ---------- */
+
+header {
+
+    width: 100%;
+    max-width: 700px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+h1 {
+
+    font-size: 34px;
+
+}
+
+#level-info {
+
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+/* ---------- Main ---------- */
+
+main {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+/* ---------- Game ---------- */
+
+#game {
+
+    padding: 10px;
+
+    background: #2b2b2b;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 15px rgba(0,0,0,.4);
+
+}
+
+/* ---------- Grid ---------- */
+
+#grid {
+
+    display: grid;
+
+    gap: 2px;
+
+}
+
+/* ---------- Tile ---------- */
+
+.tile {
+
+    width: 60px;
+    height: 60px;
+
+    background: #444;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition:
+        background .12s,
+        transform .08s;
+
+    user-select: none;
+
+}
+
+.tile:hover {
+
+    transform: scale(0.96);
+
+}
+
+/* ---------- Dot ---------- */
+
+.dot {
+
+    width: 24px;
+    height: 24px;
+
+    border-radius: 50%;
+
+    border: 2px solid white;
+
+}
+
+/* ---------- Controls ---------- */
+
+#controls {
+
+    margin-top: 20px;
+
+    display: flex;
+    gap: 12px;
+
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+button {
+
+    background: #3b82f6;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    padding: 12px 22px;
+
+    min-width: 150px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    transition:
+        background .15s,
+        transform .15s;
+
+}
+
+button:hover {
+
+    background: #2563eb;
+
+    transform: translateY(-2px);
+
+}
+
+button:disabled {
+
+    background: #555;
+
+    cursor: default;
+
+    transform: none;
+
+    opacity: .6;
+
+}
+
+/* ---------- Level Select ---------- */
+
+#level-select-menu {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.65);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.hidden {
+
+    display: none !important;
+
+}
+
+#level-select-box {
+
+    background: #2d2d2d;
+
+    width: 420px;
+
+    max-width: 95%;
+
+    border-radius: 10px;
+
+    padding: 25px;
+
+}
+
+#level-select-box h2 {
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+#level-list {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+.level-button {
+
+    padding: 12px;
+
+    background: #555;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    text-align: center;
+
+    transition: .15s;
+
+}
+
+.level-button:hover {
+
+    background: #666;
+
+}
+
+.level-button.locked {
+
+    opacity: .4;
+
+    cursor: default;
+
+}
+
+.level-button.finished {
+
+    background: #2ecc71;
+
+    color: white;
+
+    font-weight: bold;
+
+}
+
+.level-button.current {
+
+    background: #3b82f6;
+
+    color: white;
+
+    font-weight: bold;
+
+    border: 2px solid white;
+
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 650px) {
+
+    header {
+
+        flex-direction: column;
+
+        gap: 12px;
+
+    }
+
+    .tile {
+
+        width: 48px;
+        height: 48px;
+
+    }
+
+    .dot {
+
+        width: 18px;
+        height: 18px;
+
+    }
+
+    button {
+
+        min-width: 120px;
+
+    }
+
+}

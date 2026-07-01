@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Path</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Color Path</h1>
+
+        <div id="level-info">
+            <span id="level-name">Level 1</span>
+        </div>
+    </header>
+
+    <main>
+
+        <div id="game">
+
+            <div id="grid"></div>
+
+        </div>
+
+        <div id="controls">
+
+            <button id="restart">
+                Restart
+            </button>
+
+            <button id="previous-level">
+                Previous Level
+            </button>
+
+            <button id="next-level">
+                Next Level
+            </button>
+
+            <button id="level-select">
+                Level Select
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Level Select Window -->
+    <div id="level-select-menu" class="hidden">
+
+        <div id="level-select-box">
+
+            <h2>Select Level</h2>
+
+            <div id="level-list"></div>
+
+            <button id="close-level-select">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="levels.js"></script>
+    <script src="tile.js"></script>
+    <script src="grid.js"></script>
+    <script src="path.js"></script>
+    <script src="input.js"></script>
+    <script src="win.js"></script>
+    <script src="save.js"></script>
+    <script src="levelselect.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
